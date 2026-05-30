@@ -1,0 +1,93 @@
+{
+  "info": {
+    "name": "Department Service",
+    "_postman_id": "c8d2c9d4-4f85-4c33-8a12-abc123456789",
+    "description": "Postman collection for Department microservice",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create Department",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"deptName\": \"IT\",\n  \"deptCode\": \"IT001\",\n  \"deptDescription\": \"Information Technology Department\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8081/api/departments",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8081",
+          "path": ["api", "departments"]
+        }
+      }
+    },
+    {
+      "name": "Get All Departments",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8081/api/departments",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8081",
+          "path": ["api", "departments"]
+        }
+      }
+    },
+    {
+      "name": "Get Department by ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8081/api/departments/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8081",
+          "path": ["api", "departments", "1"]
+        }
+      }
+    },
+    {
+      "name": "Update Department",
+      "request": {
+        "method": "PUT",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"deptName\": \"HR\",\n  \"deptCode\": \"HR001\",\n  \"deptDescription\": \"Human Resources Department\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8081/api/departments/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8081",
+          "path": ["api", "departments", "1"]
+        }
+      }
+    },
+    {
+      "name": "Delete Department",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8081/api/departments/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8081",
+          "path": ["api", "departments", "1"]
+        }
+      }
+    }
+  ]
+}
+

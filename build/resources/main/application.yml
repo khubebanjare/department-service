@@ -1,0 +1,14 @@
+server:
+  port: 9083
+
+spring:
+  application:
+    name: department-service
+  config:
+    import: "optional:configserver:http://localhost:8888"
+
+info:
+  app:
+    name: "${spring.application.name}"
+    description: "Department Service for managing department data"
+    version: "1.0.0"
